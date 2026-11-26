@@ -55,9 +55,5 @@ Explore curated case studies and project overviews demonstrating my work as a Da
 _Last update: 2026-08-17 16:43 (America/Recife)_
 <!-- STATS:END -->
 
-## 📚 History of public Github contributions
-![Github Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=philkleer&layout=compact)
-
-
 
 
