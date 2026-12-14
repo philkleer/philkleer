@@ -3,7 +3,7 @@
 - 🙋🏻‍♂️ Pronouns: he/him, ele/dele, er/ihm
 - 🧑‍💻 current position: Data Scientist at [Involves](https://involves.com)
 - 🏠 websites: [LinkedIn](https://de.linkedin.com/in/kleer)
-- 📧 e-mail: oliveura-kleer (at) posteo (dot) com
+- 📧 e-mail: oliveira-kleer (at) posteo (dot) com
 - 🗣️: 🇩🇪, 🇧🇷, 🇺🇸
 
 Ph.D.-trained Data Scientist with 8+ years of experience in quantitative analysis, statistical modeling, and applied data science. I specialize in building reproducible analytical workflows and production-grade data applications that support data-driven decision-making.
